@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" 
+    crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" 
+    crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="accordion" id="abc">
+        <div class="accordion-item">
+            <h2 class="accordian-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                    Accordion item #1
+                </button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#abc">
+                <div class="accordion-body">
+                    This is the first item's of accordion
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                    Dolores nostrum consequuntur ea velit quibusdam aperiam, accusamus fuga tempore, 
+                    ut quis quas veritatis nesciunt incidunt modi ratione deserunt et quos vel.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordian-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                    Accordion item #2
+                </button>
+            </h2>
+            <div id="collapse2" class="accordion-collapse show" data-bs-parent="#abc">
+                <div class="accordion-body">
+                    This is the first item's of accordion
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                    Dolores nostrum consequuntur ea velit quibusdam aperiam, accusamus fuga tempore, 
+                    ut quis quas veritatis nesciunt incidunt modi ratione deserunt et quos vel.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordian-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                    Accordion item #3
+                </button>
+            </h2>
+            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#abc">
+                <div class="accordion-body">
+                    This is the first item's of accordion
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                    Dolores nostrum consequuntur ea velit quibusdam aperiam, accusamus fuga tempore, 
+                    ut quis quas veritatis nesciunt incidunt modi ratione deserunt et quos vel.
+                </div>
+            </div>
+        </div>
+    </div>
+  </body>
+</html>
