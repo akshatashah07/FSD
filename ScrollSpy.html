@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" 
+    crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" 
+    crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top" id="abc">
+        <div class="container-fluid">
+            <ul class="navbar-nav nav-pills m-2">
+                <li class="nav-item"><a class="nav-link active" href="#Section1">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#Section2">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#Section3">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div data-bs-spy="scroll" data-bs-target="#abc">
+        <div id="Section1" class="container-fluid bg-success" style="height: 900px; padding: 100px;">
+            <h1>Welcome to Home Section</h1>
+            <p>Enjoy Scrolling</p>
+        </div>
+        <div id="Section2" class="container-fluid bg-primary" style="height: 900px; padding: 100px;">
+            <h1>Welcome to About Section</h1>
+            <p>Enjoy Scrolling</p>
+        </div>
+        <div id="Section3" class="container-fluid bg-secondary" style="height: 900px; padding: 100px;">
+            <h1>Welcome to Contact Section</h1>
+            <p>Enjoy Scrolling</p>
+        </div>
+    </div>
+  </body>
+  </html>
