@@ -1,0 +1,54 @@
+<!-- Write a Bootstrap 5 program that demonstrates the use of both an offcanvas
+and a modal component.
+Add "Add to Cart" button. When the user clicks the "Add to Cart" button, an
+offcanvas should open from the right side of the page. The offcanvas must
+display the messages:
+•"Product has been added to your cart successfully."
+•"Would you like to proceed to checkout?"
+Inside the offcanvas, include a "Checkout" button. When this button is
+clicked, a modal should open. The modal must display the confirmation
+message:
+•"Are you sure you want to proceed with the checkout?"
+The modal should also contain a Close button to dismiss it. No need to add
+modal header. Just add modal body with content and modal footer with
+button to close the modal. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" 
+    crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" 
+    crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+    <button class="btn btn-primary" data-bs-target="#abc" data-bs-toggle="offcanvas"><i class="bi bi-cart"></i> Add to Cart</button>
+    <div class="offcanvas offcanvas-end" id="abc">
+        <div class="offcanvas-body">
+            <div>
+                Product has been added to your cart successfully.
+                Would you like to proceed to checkout?
+            </div>
+            <button class="btn btn-danger" data-bs-dismiss="offcanvas" data-bs-target="#bcd" data-bs-toggle="modal">Checkout</button>
+        </div>
+    </div>
+    <div class="modal" id="bcd">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                    Are you sure you want to proceed with the checkout ?
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Yes ! I am Sure.</button>
+                </div>
+            </div>
+        </div>
+    </div>
+  </body>
+</html>
