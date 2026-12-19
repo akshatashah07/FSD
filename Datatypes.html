@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Premitive datatypes -->
+    <script language="javascript" type="text/javascript">
+        var a = undefined;
+        var b = "test";
+        var c = true;
+        var d = 5;
+        var e = null;
+        document.write(typeof(a)+"<br>")
+        document.write(typeof(b)+"<br>")
+        document.write(typeof(c)+"<br>")
+        document.write(typeof(d)+"<br>")
+        document.write(typeof(e)+"<br>")
+        document.write("<br>")
+
+        //Non-Premitive Datatypes
+        //object
+        const Person = {firstname:"Akshata",lastname:"Shah",age:20}
+        document.write(Person.firstname+" ");
+        document.write(Person["lastname"]+" ")
+        document.write(Person.age+"<br>")
+        document.write("<br>")
+
+        //array
+        const fruits = ["Banana","Apple","Orange","Mango"]
+        document.write(fruits[0]+"<br>")
+        document.write(fruits[1]+"<br>")
+        document.write(fruits[2]+"<br>")
+        document.write(fruits[3]+"<br>")
+        document.write(fruits[4]+"<br>")
+        document.write(fruits.length+"<br>")
+        document.write(fruits[fruits.length-2]+"<br>")
+        document.write("<br>")
+
+        //Array of Object
+        let students = [{name: "Rahul", age: 20, rollno: 20},
+            {name: "Amit", age: 21, rollno: 21},
+            {name: "Om", age: 22, rollno: 22},
+            {name: "Pratik", age: 23, rollno: 23},
+            {name: "Rudra", age: 24, rollno: 24},
+        ]
+        document.write(students[0].name)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" type="text/javascript">
+        //for loop
+        //for(init; condition; steps)
+        for(let i=1; i<=10; i++){
+            //document.write(i)
+            console.log(i)
+        }
+        
+        for(let x=1; x<=50; x++){
+            if(x%3==0){
+                console.log(x)
+            }
+        }
+
+        for(let x=1; x<=50; x++){
+            if(x%4==0){
+                console.log(x)
+            }
+        }
+
+        let n = 5;
+        for(z=1; z<=10; z++){
+            console.log(n + " * "+z+" = "+ n*z)
+        }
+
+        //while loop
+        let a = 1;
+        while(a<=5){
+            console.log(a);
+            a++;
+        }
+
+        //do---while loop
+        let b = 6;
+        do{
+            console.log(b);
+            b++;
+        }
+        while(b<=5);
+
+        //for---of loop -> Array String
+        let fruits = ["apple","banana","orange"]
+        for(let fruit of fruits){
+            console.log(fruit)
+            console.log(fruit[0])
+        }
+
+        //for in loop -> object
+        let user = {
+            name : "xyz",
+            age : 20,
+            city : "Ahmedabad"
+        }
+        for(let key in user){
+            console.log(key+" : "+user[key]);
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
