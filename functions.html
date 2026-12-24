@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" type="text/javascript">
+        // What is javascript function? 
+        // ANS: It is a group of resuable code. You can call it anywhere in the program. 
+        // It helps to reduce repetation and improve resuability.
+        // syntax: function funcName(para1,para2){funcBody}
+
+        // function Triggred by an Event(button click)
+        function showmsg1(){
+            alert("Button clicked!!")
+        }
+        function showmsg2(a,b){
+            alert(a + " " + b)
+        }
+
+        // function called explicitly from js-code
+        function add(a,b){
+            return a+b
+        }
+        let result = add(5,10)
+        document.write(result) // document.write(add(10,20))
+
+        // automatically executed function
+        (function(){
+            document.write("Welcome to our website <br>");
+        })(); //ye wala function sabko comment krke run krna
+
+        // one func calling another func
+        function info(first,last){
+            var full = first + " " + last;
+            return full;
+        }
+        function hehe(){
+            result = info("abc","xyz")
+            document.write(result)
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="Click me!" onClick="showmsg1()">
+    <input type="button" value="Click me!" onClick="showmsg2(10,20)">
+    <input type="button" value="Function calling!!" onclick="hehe()">
+</body>
+</html>

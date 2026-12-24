@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" type="text/javascript">
+        // push(): add the data
+        // pop(): remove 
+        // map(): transform
+        // filter(): 
+        // foreach: printout 
+        // includes(): true/false 
+        // find(): finds the data
+
+        let fruits = ['apple','banana']
+        fruits.push('orange')
+        console.log(fruits)
+
+        let a = fruits.pop()
+        console.log(fruits)
+        console.log(a)
+
+        let numbers = [1,2,3,4,5]
+        let square = numbers.map(num => num*num)
+        console.log(square)
+
+        let age = numbers.filter(a => a>=3)
+        console.log(age)
+
+        numbers.forEach(name => {
+            console.log("Number" + name)
+        });
+
+        let i = numbers.includes("1")
+        console.log(i)
+
+        let users = [
+            {id:1, name:"Amit"},
+            {id:2, name:"Arman"},
+            {id:3, name:"Harsh"},
+            {id:4, name:"Parth"}
+        ]
+        let user = users.find(u => u.id === 3) // (=): used for assignment, (== , ===): used for checking values accurately.
+        console.log(user)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
