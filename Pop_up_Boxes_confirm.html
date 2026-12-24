@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" type="text/javascript">
+        function abc(){
+            res = confirm("Do you want to Continue ??");
+            if (res==true){
+                document.write("User wants to continue...!!")
+                return true
+            }
+            else{
+                document.write("User does not want to continue !!")
+                return false
+            }
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="OK" onclick="abc()">
+</body>
+</html>
