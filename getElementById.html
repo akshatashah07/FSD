@@ -6,20 +6,37 @@
     <title>Document</title>
 </head>
 <body>
-    <p id="p1" title="Demo">
+    <p class = "c1">
         Lorem ipsum dolor sit amet consectetur adipisicing elit. 
         Natus, totam et praesentium, non corrupti optio, dicta 
         perferendis excepturi itaque dignissimos quos quas cupiditate possimus? 
         Ipsam consectetur sed totam distinctio voluptates.
     </p>
-    <img id="p2">
+    <p class = "c1">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+        Eveniet vitae ipsam non consequuntur architecto mollitia qui. 
+        Ipsa minus fugiat explicabo, quae hic magni tenetur culpa, 
+        beatae aspernatur officia cumque laboriosam.
+    </p>
+    <!-- <img id="p3"> -->
     <script language="javascript" type="text/javascript">
         //document.getElementById("p1").innerHTML="<b> Hi </b>"
         //document.getElementById("p1").innerText="<b> Hi </b>"
         // document.getElementById("p1").style.backgroundColor="lightblue"
         //document.getElementById("p2").setAttribute("src","nature1.jfif")
         //alert(document.getElementById("p1").getAttribute("title"))
-        document.getElementById("p1").removeAttribute("title")
+        //document.getElementById("p1").removeAttribute("title")
+        //document.querySelector("p").style.color ="red"
+        //document.querySelector("#p2").style.color="red"
+        // let x = document.querySelectorAll("p")
+        // for (i=0; i<x.length; i++){
+        //     x[i].style.color="red"
+        // }
+        var x = document.getElementsByClassName("c1")
+        // x[0].innerHTML = "Changed"
+        for (var i = 0; i < x.length; i++){
+            x[i].innerHTML = "BG";
+        }
     </script>
 </body>
 </html>

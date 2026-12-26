@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- oninput -> Immediately when value change -->
+     <!-- <input type="text" oninput="this.value = this.value.toUpperCase()"> -->
+
+    <!-- onchange -> When value changes and focus is lost -->
+     <!-- <input type="text" onchange="this.value = this.value.toUpperCase()"> -->
+
+    <!-- onblur -> When field loses focus -->
+     <!-- <input type="text" onblur="this.value = this.value.toUpperCase()">  -->
+
+    <!-- onfocus -> When field get focus -->
+     <!-- <input type="text" onfocus="this.value = this.value.toUpperCase()"> -->
+
+    <!-- onsubmit -> When form submit -->
+     <form action="#" onsubmit="myfunction()">
+        Enter Name : <input type="text" name="fname" id="fname">
+        <input type="submit" value="Submit">
+     </form>
+
+     <script>
+        function myfunction(){
+            a = document.getElementById("fname").value;
+            alert("The form was submitted ! Welcome " + a)
+        }
+     </script>
+</body>
+</html>

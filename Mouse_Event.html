@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- OnClick -->
+    <h2 onclick="alert(this.innerHTML)">Hello</h2>
+    <button onclick="alert('clicked')">Click</button> <br> <br>
+
+    <!-- OnMouseDown & OnMouseUp -->
+     <!-- <div onmousedown="mdown(this)" onmouseup="mup(this)">Click Me</div>
+     <script>
+        function mdown(e){
+            e.style.backgroundColor = "Yellow";
+            e.innerHTML = "Mouse Down";
+        }
+
+        function mup(e){
+            e.style.backgroundColor = "pink";
+            e.innerHTML = "Mouse Up";
+        }
+     </script> -->
+
+     <!-- OnMouseOver & OnMouseOut -->
+     <div onmouseover="mdown(this)" onmouseout="mup(this)">Click Me</div>
+     <script>
+        function mdown(e){
+            e.style.backgroundColor = "Yellow";
+            e.innerHTML = "Mouse Over";
+        }
+
+        function mup(e){
+            e.style.backgroundColor = "pink";
+            e.innerHTML = "Mouse Out";
+        }
+     </script>
+</body>
+</html>
